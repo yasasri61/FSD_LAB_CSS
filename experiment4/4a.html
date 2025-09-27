@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selector Forms</title>
+  <style>
+    /* Simple selectors */
+    p { color: purple; }                 /* element selector */
+    #unique { background: lightyellow; } /* ID selector */
+    .highlight { color: blue; }          /* class selector */
+    h2, h3 { color: green; }             /* group selector */
+    * { margin: 5px; }                   /* universal selector */
+
+    /* Combinator selectors */
+    div p { font-style: italic; }        /* descendant */
+    div > p { font-weight: bold; }       /* child */
+    h3 + p { color: orange; }            /* adjacent sibling */
+    h3 ~ p { text-decoration: underline; } /* general sibling */
+
+    /* Pseudo-class */
+    a:hover { color: red; }
+
+    /* Pseudo-element */
+    p::first-letter { font-size: 20px; color: brown; }
+
+    /* Attribute selector */
+    input[type="text"] { border: 2px solid green; }
+  </style>
+</head>
+<body>
+
+  <h2>Selector Demo</h2>
+
+  <p id="unique">This uses ID selector.</p>
+  <p class="highlight">This uses Class selector.</p>
+
+  <div>
+    <p>Descendant of div</p>
+    <p>Direct child of div</p>
+  </div>
+
+  <h3>Sibling Example</h3>
+  <p>Adjacent sibling (orange)</p>
+  <p>General sibling (underlined)</p>
+
+  <a href="#">Hover over me</a>
+  <p>First letter is styled.</p>
+
+  <form>
+    Name: <input type="text" placeholder="Enter name">
+  </form>
+
+</body>
+</html>
